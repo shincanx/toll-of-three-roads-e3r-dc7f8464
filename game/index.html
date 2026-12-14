@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Toll of Three Roads — an ASCII roguelike</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0d100c; color:#e8e3c8; font-family:ui-monospace,Menlo,Consolas,monospace; }
+  header { padding:14px 22px 4px; }
+  h1 { margin:0; font-size:34px; letter-spacing:2px; color:#f2c14e; }
+  .sub { font-size:17px; color:#b9c4a3; }
+  main { display:flex; gap:18px; padding:12px 22px; align-items:flex-start; }
+  #map { font-size:23px; line-height:1.18; background:#141a12; border:2px solid #4a5a3a; padding:14px 16px; margin:0; white-space:pre; }
+  #side { flex:1; min-width:340px; }
+  .panel { background:#171d14; border:2px solid #4a5a3a; padding:14px 16px; font-size:17px; line-height:1.45; }
+  .big { font-size:22px; font-weight:bold; color:#f2c14e; }
+  .region { font-size:24px; font-weight:bold; color:#9fd08a; }
+  .quest { color:#ffd97a; font-weight:bold; }
+  .clue { color:#a8d8ea; }
+  .warn { color:#ff8a5c; }
+  .keys, .dim { color:#93a184; }
+  hr { border:0; border-top:1px solid #3a4630; }
+  #below { padding:0 22px 8px; }
+  .encounter, .journal, .overview, .outcome { background:#1c1710; border:2px solid #f2c14e; padding:14px 18px; font-size:19px; line-height:1.5; }
+  .journal { background:#141a12; border-color:#4a5a3a; font-size:17px; }
+  .intent { color:#ff8a5c; font-weight:bold; font-size:21px; }
+  .freeze { color:#ffd97a; }
+  .opt { margin:6px 0; }
+  .why { color:#a8d8ea; font-size:16px; margin-left:28px; }
+  .road { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; align-items:stretch; margin:12px 0; }
+  .cell { background:#141a12; border:2px solid #4a5a3a; padding:9px; font-size:16px; }
+  .cell.here { border-color:#f2c14e; }
+  .arrow { align-self:center; color:#f2c14e; }
+  .me { color:#ffe45c; font-weight:bold; background:#4a3d10; }
+  .foe { color:#ff6b5c; font-weight:bold; }
+  .water { color:#5cb8e6; }
+  .wall { color:#55604c; }
+  .quest { color:#ffd97a; }
+  #credits { padding:6px 22px 16px; color:#93a184; font-size:15px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>THE TOLL OF THREE ROADS</h1>
+  <div class="sub">An ASCII roguelike: nine regions, one quest, every encounter priced in the open — strike, pay gear, gamble, or retreat.</div>
+</header>
+<main>
+  <pre id="map" aria-label="ASCII map"></pre>
+  <div id="side"></div>
+</main>
+<div id="below"></div>
+<div id="credits"></div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
